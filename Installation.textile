@@ -1,0 +1,16 @@
+**Welcome To Saweria Webhook For Whatsapp.**
+
+Thanks To : 
+- Pedrolopez
+- JadlionHD
+
+
+**`Pastikan NodeJS Versi 13+ Keatas!`**
+**1. Jalankan Install.bat!
+2. Silakan Jalankan Start.bat
+3. Ikuti Instruksi Jika Kamu Disuruh Untuk Mengkonfigurasi config.json
+4. Pastikan Untuk GroupID Tidak Boleh Diisi, Karena Hanya Bisa Untuk Command Group Saja.
+5. Setelah Selesai, Kamu Diarahkan Untuk Scan QR Pertama Kali (Tidak Boleh MultiDevice)
+6. Jika Authenticated, Maka Link Webhook Akan Muncul
+7. Silakan Buka Link https://saweria.co/admin/integrations, Lalu Pilih Webhook Dan Paste Link Webhook Dari Console.
+!https://ibb.co/02DXhrD(a)!**
