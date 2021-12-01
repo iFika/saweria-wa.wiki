@@ -13,4 +13,4 @@ Thanks To :
 5. Setelah Selesai, Kamu Diarahkan Untuk Scan QR Pertama Kali (Tidak Boleh MultiDevice)
 6. Jika Authenticated, Maka Link Webhook Akan Muncul
 7. Silakan Buka Link https://saweria.co/admin/integrations, Lalu Pilih Webhook Dan Paste Link Webhook Dari Console.
-!https://ibb.co/02DXhrD(a)!**
+!https://i.ibb.co/02DXhrD/image.png(a)!**
