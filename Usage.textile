@@ -1,0 +1,9 @@
+*Usage Saweria Whatsapp*
+
+1. Jika Sudah Selesai Instalasi, Maka Selanjutnya Buka Whatsapp Dan Invite Botnya ke Grup Public Supaya Bisa Dikonfigurasi
+2. Silakan Ketik "prefixgroup. Contoh (s!group)"
+<pre><code>Untuk Prefix Bisa Disetting Di Config.json!</code></pre>
+3. Jika Sudah ada Konfigurasi Berhasil, Maka Selesai! Silakan Munculkan Notifikasi Untuk Test.
+4. Dan Tadaa! Muncul🚀
+!https://i.ibb.co/HxBJWnr/image.png(Selesai)!
+*_Diatas Ini Contoh Donasi Saweria Terkirim!_*
